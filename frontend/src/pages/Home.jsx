@@ -2,6 +2,11 @@ import { useState, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { useReveal } from '../components/useReveal'
 
+import img1 from "../assets/banner1.jpg"
+import img2 from "../assets/banner2.jpg"
+import img3 from "../assets/banner3.jpg"
+import img4 from "../assets/banner4.jpg"
+
 const stats = [
   { value: '10+', label: 'Years of Excellence' },
   { value: '50+', label: 'Projects Completed' },
@@ -116,10 +121,20 @@ function ServiceCard({ icon, title, desc, delay }) {
   )
 }
 
+const bannerImages = [img1, img2, img3, img4]
+
 export default function Home() {
   const statsRef    = useReveal()
   const clientsRef  = useReveal()
   const sectionRef  = useReveal()
+  const [currentSlide, setCurrentSlide] = useState(0)
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentSlide(prev => (prev + 1) % bannerImages.length)
+    }, 4000)
+    return () => clearInterval(timer)
+  }, [])
 
   return (
     <main>
@@ -142,22 +157,37 @@ export default function Home() {
           />
         </div>
 
-        {/* Orange accent block */}
+        {/* Image Slider – right side */}
         <div
-          className="absolute right-0 top-0 bottom-0 w-[45%] hidden lg:block"
-          style={{
-            background: 'linear-gradient(135deg, #f2854a 0%, #d9673a 100%)',
-            clipPath: 'polygon(15% 0, 100% 0, 100% 100%, 0 100%)',
-          }}
-        />
-
-        {/* Floating logo on right */}
-        <div className="absolute right-[5%] top-1/2 -translate-y-1/2 hidden lg:flex items-center justify-center w-[35%]">
-          <img
-            src="/logo.png"
-            alt="Pushpak Associates"
-            className="w-56 h-56 object-contain animate-float brightness-0 invert"
-          />
+          className="absolute right-0 top-0 bottom-0 w-[45%] hidden lg:block overflow-hidden"
+          style={{ clipPath: 'polygon(15% 0, 100% 0, 100% 100%, 0 100%)' }}
+        >
+          {bannerImages.map((src, i) => (
+            <img
+              key={i}
+              src={src}
+              alt={`Banner ${i + 1}`}
+              className="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000"
+              style={{ opacity: i === currentSlide ? 1 : 0 }}
+            />
+          ))}
+          {/* Subtle orange tint overlay */}
+          <div className="absolute inset-0 bg-[#f2854a]/20" />
+          {/* Slide dots */}
+          <div className="absolute bottom-8 right-8 flex gap-2 z-10">
+            {bannerImages.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => setCurrentSlide(i)}
+                className="transition-all duration-300 rounded-full bg-white"
+                style={{
+                  width: i === currentSlide ? '20px' : '8px',
+                  height: '8px',
+                  opacity: i === currentSlide ? 1 : 0.5,
+                }}
+              />
+            ))}
+          </div>
         </div>
 
         {/* Hero content */}

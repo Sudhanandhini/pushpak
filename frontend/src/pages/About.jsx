@@ -1,6 +1,8 @@
 import PageHero from '../components/PageHero'
 import { useReveal } from '../components/useReveal'
 
+import about from "../assets/banner2.jpg"
+
 const services = [
   {
     title: 'External Development',
@@ -117,9 +119,9 @@ export default function About() {
             <div className="relative flex justify-center items-center">
               <div className="w-72 h-72 md:w-96 md:h-96 rounded-full bg-[#f0f2f4] flex items-center justify-center relative">
                 <img
-                  src="/logo.png"
+                  src={about}
                   alt="Pushpak Associates"
-                  className="w-52 h-52 object-contain"
+                  className="w-72 h-72 object-cover rounded-full md:w-96 md:h-96"
                 />
                 {/* Orbiting badge */}
                 <div

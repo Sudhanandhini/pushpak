@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
+import logo from '../assets/logo.jpg'
 
 const links = [
   { to: '/',         label: 'Home' },
@@ -33,24 +34,24 @@ export default function Navbar() {
           : 'bg-white shadow-md'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-5 md:px-10 flex items-center justify-between h-[72px]">
+      <div className="max-w-7xl mx-auto px-5 md:px-10 flex items-center justify-between h-[96px]">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-3 group">
           <img
-            src="/logo.png"
+            src={logo}
             alt="Pushpak Associates Logo"
-            className="h-11 w-auto object-contain"
+            className="h-20 w-auto object-contain"
           />
           <div className="leading-tight">
             <div
-              className={`font-display font-bold text-[17px] tracking-wide transition-colors ${
+              className={`font-display font-bold text-[32px] tracking-wide transition-colors ${
                 transparent ? 'text-white' : 'text-[#3d4a56]'
               }`}
             >
               PUSHPAK
             </div>
             <div
-              className={`text-[11px] font-body tracking-[0.2em] uppercase transition-colors ${
+              className={`text-[20px] font-body tracking-[0.2em] uppercase transition-colors ${
                 transparent ? 'text-[#f2854a]' : 'text-[#f2854a]'
               }`}
             >
@@ -67,7 +68,7 @@ export default function Navbar() {
               to={to}
               end={to === '/'}
               className={({ isActive }) =>
-                `relative px-4 py-2 text-[13.5px] font-body font-medium tracking-wide transition-colors group ${
+                `relative px-4 py-2 text-[16px] font-body font-medium tracking-wide transition-colors group ${
                   isActive
                     ? 'text-[#f2854a]'
                     : transparent
@@ -90,7 +91,7 @@ export default function Navbar() {
           ))}
           <Link
             to="/contact"
-            className="ml-4 btn-orange text-[13.5px]"
+            className="ml-4 btn-orange text-[16px]"
           >
             Get in Touch
           </Link>
@@ -122,7 +123,7 @@ export default function Navbar() {
             to={to}
             end={to === '/'}
             className={({ isActive }) =>
-              `block px-6 py-3.5 text-[14px] font-body font-medium border-b border-gray-50 transition-colors ${
+              `block px-6 py-3.5 text-[16px] font-body font-medium border-b border-gray-50 transition-colors ${
                 isActive ? 'text-[#f2854a] bg-orange-50' : 'text-[#3d4a56] hover:text-[#f2854a]'
               }`
             }
@@ -131,7 +132,7 @@ export default function Navbar() {
           </NavLink>
         ))}
         <div className="px-6 py-4">
-          <Link to="/contact" className="btn-orange block text-center text-[13.5px]">
+          <Link to="/contact" className="btn-orange block text-center text-[16px]">
             Get in Touch
           </Link>
         </div>

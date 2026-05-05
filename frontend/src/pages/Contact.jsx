@@ -27,12 +27,12 @@ const contactDetails = [
     value: 'venu@pushpakassociates.in',
     link: 'mailto:venu@pushpakassociates.in',
   },
-  {
-    icon: '🌐',
-    label: 'Website',
-    value: 'www.pushpakassociates.in',
-    link: 'https://www.pushpakassociates.in',
-  },
+  // {
+  //   icon: '🌐',
+  //   label: 'Website',
+  //   value: 'www.pushpakassociates.in',
+  //   link: 'https://www.pushpakassociates.in',
+  // },
   {
     icon: '🧾',
     label: 'GSTIN',
@@ -67,6 +67,7 @@ export default function Contact() {
         subtitle="Reach out to discuss your project requirements. We'd love to hear from you."
       />
 
+      {/* ── Row 1: Contact Details + Form ── */}
       <section className="py-20 md:py-28 bg-white">
         <div className="max-w-7xl mx-auto px-5 md:px-10 grid grid-cols-1 lg:grid-cols-2 gap-14">
           {/* Contact Info */}
@@ -103,17 +104,6 @@ export default function Contact() {
                   </div>
                 </div>
               ))}
-            </div>
-
-            {/* Map embed placeholder */}
-            <div className="mt-10 rounded-sm overflow-hidden border border-gray-200 h-52">
-              <iframe
-                title="Pushpak Associates Location"
-                src="https://maps.google.com/maps?q=Hebbal+Kempapura,+Bangalore+560062&output=embed"
-                className="w-full h-full"
-                loading="lazy"
-                style={{ border: 0 }}
-              />
             </div>
           </div>
 
@@ -241,6 +231,17 @@ export default function Contact() {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* ── Row 2: Full-width Map ── */}
+      <section className="w-full h-[450px]">
+        <iframe
+          title="Pushpak Associates Location"
+          src="https://maps.google.com/maps?q=Hebbal+Kempapura,+Bangalore+560062&output=embed"
+          className="w-full h-full"
+          loading="lazy"
+          style={{ border: 0, display: 'block' }}
+        />
       </section>
     </main>
   )

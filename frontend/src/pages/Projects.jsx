@@ -9,44 +9,58 @@ const projects = [
   {
     category: 'Completed',
     location: 'Manyata Embassy Campus',
-    title: 'Master Plan – Hardscape & Utilities',
-    tags: ['Hardscape', 'Plumbing', 'Irrigation', 'Storm Water'],
-    desc: 'Master plan covering hardscape development, plumbing, storm water, flood mitigation, and complete irrigation system.',
+    title: 'Master Plan',
+    tags: ['Hardscape', 'Plumbing', 'Storm Water', 'Flood Mitigation', 'Irrigation'],
+    desc: 'Hardscape development, Plumbing, Storm water & flood mitigation, and Irrigation System.',
   },
   {
     category: 'Completed',
     location: 'Manyata Embassy Campus',
     title: 'Block M3 Parcel 2',
     tags: ['Pavers', 'Fabrication', 'Plumbing'],
-    desc: 'External civil finishes including pavers laying, fabrication works, and complete external plumbing.',
+    desc: 'External civil finishes – Pavers laying, fabrication, and External plumbing.',
   },
   {
     category: 'Completed',
     location: 'Manyata Embassy Campus',
     title: 'Block K External Development',
     tags: ['Pavers', 'External Development'],
-    desc: 'Complete pavers laying for external development across Block K.',
+    desc: 'Pavers laying.',
   },
   {
     category: 'Completed',
     location: 'Manyata Embassy Campus',
-    title: 'Block D1D2 – Barricade & Civil Works',
-    tags: ['Barricade', 'Block Work', 'Plastering', 'HT Cabling'],
-    desc: '6m height branding barricade works, wall block work and plastering, tree transplantation, HT cabling, guide wall, and retaining wall.',
+    title: 'Parcel A Tower -01 & 2',
+    tags: ['Block Work', 'Plastering'],
+    desc: 'Block work & Plastering works.',
+  },
+  {
+    category: 'Completed',
+    location: 'Manyata Embassy Campus',
+    title: 'Block L4',
+    tags: ['Site Clearance', 'Ramp Construction', 'Pavers'],
+    desc: 'Site Clearance and Construction of Ramp, Pavers removing & re-installation.',
+  },
+  {
+    category: 'Completed',
+    location: 'Manyata Embassy Campus',
+    title: 'Block D1D2',
+    tags: ['Barricade', 'Block Work', 'Plastering', 'HT Cabling', 'Tree Transplantation'],
+    desc: '6m height Branding Barricade works, Wall Block work and plastering, Tree Transplantation, HT cabling, Guide wall, and retaining wall.',
   },
   {
     category: 'Completed',
     location: 'Embassy East Avenue',
     title: 'Site Clearance & Barricading',
-    tags: ['Barricading', 'Site Clearance'],
-    desc: 'Site clearances and comprehensive barricading works for Embassy East Avenue.',
+    tags: ['Site Clearance', 'Barricading'],
+    desc: 'Site clearances and barricading works.',
   },
   {
     category: 'Completed',
     location: 'Yamarulu',
-    title: 'Steel Structure Warehouse',
+    title: 'Ware House (Client Requirement)',
     tags: ['Steel Structure', 'Civil'],
-    desc: 'Steel structure warehouse (120×55 ft) and 2BHK house construction.',
+    desc: 'Steel Structure ware House (120×55ft) and 2BHK House.',
   },
 
   // ONGOING
@@ -54,71 +68,99 @@ const projects = [
     category: 'Ongoing',
     location: 'Embassy Springs',
     title: 'Plotted Development',
-    tags: ['Concrete Paving', 'Park Development', 'Underground Services'],
-    desc: 'Concrete paving, grit finishing, kerb laying, park development, underground sump, light poles, DG, MS structure and features including kids play and gym area.',
+    tags: ['Concrete Paving', 'Park Development', 'Underground Services', 'MS Structure'],
+    desc: 'Concrete paving, grit finishing, kerb laying, park development, Underground services – kids play, gym area, Pavilion, underground sump, Light pole, DG, MS structure Pedstral Foundation and features.',
   },
   {
     category: 'Ongoing',
     location: 'Manyata Embassy Campus',
     title: 'Block D3 – External Development & PHE',
-    tags: ['Pavers', 'Plumbing', 'Irrigation', 'Concrete Paving'],
-    desc: 'Pavers, kerbs and grass pavers laying, concrete paving, inside and external plumbing, and irrigation works.',
+    tags: ['Pavers', 'Concrete Paving', 'Plumbing', 'Irrigation'],
+    desc: 'External development & PHE – Irrigation works: Pavers, kerbs, and grass Pavers laying, Concrete paving, Inside Plumbing, External Plumbing.',
   },
   {
     category: 'Ongoing',
     location: 'Manyata Embassy Campus',
-    title: 'Block M3 Parcel 01',
-    tags: ['External Development', 'STP', 'Irrigation', 'SS Railing'],
-    desc: 'External development, barricade, MS canopy, SS & MS railing, storm water underground sump, guard house, STP granite, automation irrigation system and MS fencing.',
+    title: 'Block M3 Parcel -01',
+    tags: ['External Development', 'Barricade', 'MS Canopy', 'SS Railing', 'STP', 'Irrigation'],
+    desc: 'External development, Barricade, MS Canopy, SS & MS Railing, Stock Foundation, Strom water Underground Sump, guard house, Toilets Blockwork, Plastering, ledge wall, floor screed, cinder filling, hume pipe laying, STP granite, Staircase granite, Spider glazing, automation Irrigation system and MS Fencing.',
   },
   {
     category: 'Ongoing',
     location: 'Manyata Embassy Campus',
-    title: 'Block L4 – Drainage & Finishes',
-    tags: ['Drainage', 'STP', 'Granite Flooring', 'SS Railing'],
-    desc: 'Subsoil & surface drainage system, STP screed, granite flooring, SS railing, flood mitigation, painting, chamber construction, and puddle flange installation.',
+    title: 'Block L4',
+    tags: ['Drainage', 'STP', 'Granite Flooring', 'SS Railing', 'Flood Mitigation'],
+    desc: 'Subsoil & Surface Drainage system, STP screed, granite flooring, SS railing, flood, Manson flood mitigation, Painting, Chamber construction, and Puddle flange installation.',
+  },
+  {
+    category: 'Ongoing',
+    location: 'Manyata Embassy Campus',
+    title: 'D1D2 Block',
+    tags: ['Retaining Wall', 'Drainage'],
+    desc: 'Construction of Retaining wall, Subsoil, and surface Drainage system.',
+  },
+  {
+    category: 'Ongoing',
+    location: 'Manyata Embassy Campus',
+    title: 'Block F2',
+    tags: ['Plumbing', 'Irrigation', 'Block Work', 'Plastering'],
+    desc: 'Plumbing, Irrigation works, Block Work and Plastering works.',
   },
   {
     category: 'Ongoing',
     location: 'Embassy Tech Village',
     title: 'Compound Wall & Hardscape',
     tags: ['Compound Wall', 'Hardscape'],
-    desc: 'Compound wall works and complete hardscape development for Embassy Tech Village.',
+    desc: 'Compound wall works and Hardscape works.',
   },
   {
     category: 'Ongoing',
-    location: 'Embassy Business Hub Phase 01',
+    location: 'Embassy Business Hub Phase -01',
     title: 'Multi-Scope Development',
-    tags: ['Irrigation', 'Compound Wall', 'Façade', 'Branding'],
-    desc: 'Irrigation work, compound wall construction, blockwork, plastering, electrical panel supply and installation, façade glass work, paintwork and branding logo fixing.',
+    tags: ['Irrigation', 'Compound Wall', 'Blockwork', 'Façade', 'Branding'],
+    desc: 'Irrigation work, Construction of Compound wall, Blockwork, Plastering, Electrical Panel supply and installation, Façade glass work, paintwork and Branding Logo fixing.',
   },
   {
     category: 'Ongoing',
     location: 'Embassy Zenith',
     title: 'Underground Services & Canopy',
-    tags: ['Underground Services', 'MS Canopy', 'PHE'],
-    desc: 'Subsoil and below-grade slab underground services, linear MS grating, puddle flange fixing, MS roof canopy, external PHE & irrigation work.',
+    tags: ['Underground Services', 'MS Grating', 'MS Canopy', 'PHE', 'Irrigation'],
+    desc: 'Subsoil and below grade slab underground services, Linier MS grating, puddle flange fixing, MS roof canopy, External PHE & Irrigation work.',
   },
   {
     category: 'Ongoing',
-    location: 'ARANYAM, Doddaballapur',
-    title: 'External Development & Irrigation',
-    tags: ['Pathway Works', 'Waterbody', 'Hardscape', 'MS Fabrication'],
-    desc: 'External development including pathway works, waterbody and hardscape, irrigation systems, and MS fabrication works. Client: AMT Ventures.',
+    location: 'Embassy Vertex – Residency Road',
+    title: 'Guide Wall & Barricade',
+    tags: ['Guide Wall', 'Barricade'],
+    desc: 'Construction of Guide wall & Barricade works.',
+  },
+  {
+    category: 'Ongoing',
+    location: 'ARANYAM Doddaballapur, Bangalore',
+    title: 'External Development & MS Fabrication',
+    tags: ['Pathway Works', 'Waterbody', 'Hardscape', 'Irrigation', 'MS Fabrication'],
+    desc: 'External development (Pathway works, Waterbody and Hardscape Works), Irrigation, and MS Fabrication works. Client: AMT Ventures.',
   },
   {
     category: 'Ongoing',
     location: 'RMZ Ecoworld',
     title: 'Pavers & Underground Works',
-    tags: ['Pavers', 'Hume Pipe', 'Chamber Construction'],
-    desc: 'Pavers removing and reinstallation, hume pipe laying, chamber construction, and fixing of FRP covers. Client: Brookfield Properties.',
+    tags: ['Pavers', 'Hume Pipe', 'Chamber Construction', 'FRP Covers'],
+    desc: 'Pavers removing and Re-installation, Hume pipe Laying, Chamber construction, and fixing of FRP covers. Client: Brookfield Properties.',
   },
   {
     category: 'Ongoing',
     location: 'Purvankara Zenium & Promade',
     title: 'Irrigation Works',
     tags: ['Irrigation'],
-    desc: 'Complete irrigation works for Purvankara Zenium and Promade developments.',
+    desc: 'Irrigation works.',
+  },
+  {
+    category: 'Ongoing',
+    location: 'Purva Meraki',
+    title: 'Subsoil Drainage',
+    tags: ['Drainage'],
+    desc: 'Subsoil Drainage works.',
   },
 
   // UPCOMING
@@ -184,7 +226,7 @@ function ProjectCard({ project, delay }) {
 
         <p className="text-[#f2854a] font-body text-[11px] tracking-widest uppercase mb-1">{project.location}</p>
         <h3 className="font-display font-semibold text-[#3d4a56] text-[18px] mb-3 leading-snug">{project.title}</h3>
-        <p className="text-[#697687] text-[13.5px] leading-relaxed flex-1">{project.desc}</p>
+        <p className="text-[#697687] text-[15px] leading-relaxed flex-1">{project.desc}</p>
 
         {/* Tags */}
         <div className="flex flex-wrap gap-1.5 mt-4">
@@ -224,7 +266,7 @@ export default function Projects() {
               <button
                 key={c}
                 onClick={() => setActive(c)}
-                className={`px-5 py-2.5 rounded-sm text-[13.5px] font-body font-medium transition-all duration-200 flex items-center gap-2 ${
+                className={`px-5 py-2.5 rounded-sm text-[16px] font-body font-medium transition-all duration-200 flex items-center gap-2 ${
                   active === c
                     ? 'bg-[#f2854a] text-white shadow-md'
                     : 'bg-white text-[#697687] border border-gray-200 hover:border-[#f2854a] hover:text-[#f2854a]'

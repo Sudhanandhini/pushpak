@@ -17,7 +17,7 @@ export default {
         },
       },
       fontFamily: {
-        display: ['"Playfair Display"', 'serif'],
+        display: ['"Poppins"', 'sans-serif'],
         body: ['"DM Sans"', 'sans-serif'],
       },
     },

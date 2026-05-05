@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import logo from '../assets/logo.jpg'
 
 export default function Footer() {
   return (
@@ -23,7 +24,7 @@ export default function Footer() {
         {/* Brand */}
         <div className="lg:col-span-1">
           <div className="flex items-center gap-3 mb-4">
-            <img src="/logo.png" alt="Pushpak Associates" className="h-12 w-auto brightness-0 invert opacity-90" />
+            <img src={logo} alt="Pushpak Associates" className="h-12 w-auto brightness-0 invert opacity-90" />
             <div>
               <div className="font-display font-bold text-white text-[16px]">PUSHPAK</div>
               <div className="text-[#f2854a] text-[10px] tracking-[0.2em] font-body">ASSOCIATES</div>
@@ -103,12 +104,12 @@ export default function Footer() {
                 karthik@pushpakassociates.in
               </a>
             </p>
-            <p className="flex gap-2 items-center">
+            {/* <p className="flex gap-2 items-center">
               <span className="text-[#f2854a]">🌐</span>
               <a href="https://www.pushpakassociates.in" target="_blank" rel="noreferrer" className="hover:text-[#f2854a] transition-colors">
                 www.pushpakassociates.in
               </a>
-            </p>
+            </p> */}
           </address>
         </div>
       </div>

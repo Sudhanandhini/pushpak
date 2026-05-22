@@ -16,7 +16,7 @@ function ScrollToTop() {
 
 export default function App() {
   return (
-    <Router basename="/pushpak/">
+    <Router basename="/">
       <ScrollToTop />
       <Navbar />
       <Routes>

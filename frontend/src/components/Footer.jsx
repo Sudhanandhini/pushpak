@@ -90,12 +90,12 @@ export default function Footer() {
           <address className="not-italic space-y-3 text-[13.5px] text-gray-400">
             <p className="flex gap-2">
               <span className="text-[#f2854a] mt-0.5">📍</span>
-              #26, Venkategowda Layout, 1st Main Road Hebbal Kempapura, Bangalore – 560062
+             No-4,1st Floor, Sai Sumukha Sterling Building, Dasarahalli Main Road, Hebbal, Banglore-560024
             </p>
             <p className="flex gap-2 items-center">
               <span className="text-[#f2854a]">📞</span>
-              <a href="tel:9964904050" className="hover:text-[#f2854a] transition-colors">
-                9964904050 / 9880012594
+              <a href="tel:9743073173" className="hover:text-[#f2854a] transition-colors">
+                9743073173
               </a>
             </p>
             <p className="flex gap-2 items-center">
@@ -118,7 +118,10 @@ export default function Footer() {
       <div className="border-t border-gray-700 py-4">
         <div className="max-w-7xl mx-auto px-5 md:px-10 flex flex-col sm:flex-row items-center justify-between gap-2 text-[12.5px] text-gray-500">
           <span>© {new Date().getFullYear()} Pushpak Associates. All rights reserved.</span>
-          <span>GSTIN: 29AFLPY5521J1ZR</span>
+            <span>Developed by <a href="https://www.sunsys.in" target="_blank" rel="noreferrer" className="hover:text-[#f2854a] transition-colors">
+              Sunsys Technologies
+            </a></span>
+          {/* <span>GSTIN: 29AFLPY5521J1ZR</span> */}
         </div>
       </div>
     </footer>

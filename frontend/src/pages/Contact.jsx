@@ -6,14 +6,14 @@ const contactDetails = [
   {
     icon: '📍',
     label: 'Address',
-    value: '#26, Venkategowda Layout, 1st Main Road Hebbal Kempapura, Bangalore – 560062',
+    value: 'No-4,1st Floor, Sai Sumukha Sterling Building, Dasarahalli Main Road, Hebbal, Banglore-560024',
     link: null,
   },
   {
     icon: '📞',
     label: 'Phone',
-    value: '9964904050 / 9880012594',
-    link: 'tel:9964904050',
+    value: '9743073173',
+    link: 'tel:9743073173',
   },
   {
     icon: '✉',

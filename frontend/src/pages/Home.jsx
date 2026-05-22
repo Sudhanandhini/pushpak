@@ -7,6 +7,12 @@ import img2 from "../assets/banner2.jpg"
 import img3 from "../assets/banner3.jpg"
 import img4 from "../assets/banner4.jpg"
 
+import img11 from "../assets/banner11 (4).webp"
+import img12 from "../assets/banner11 (3).webp"
+import img13 from "../assets/banner11 (2).webp"
+import img14 from "../assets/banner11 (1).webp"
+
+
 const stats = [
   { value: '10+', label: 'Years of Excellence' },
   { value: '50+', label: 'Projects Completed' },
@@ -121,12 +127,16 @@ function ServiceCard({ icon, title, desc, delay }) {
   )
 }
 
-const bannerImages = [img1, img2, img3, img4]
+const bannerImages = [img2, img3, img4, img11, img1,img12, img13, img14]
 
 export default function Home() {
   const statsRef    = useReveal()
   const clientsRef  = useReveal()
   const sectionRef  = useReveal()
+  const projectRef0 = useReveal()
+  const projectRef1 = useReveal()
+  const projectRef2 = useReveal()
+  const projectRefs = [projectRef0, projectRef1, projectRef2]
   const [currentSlide, setCurrentSlide] = useState(0)
 
   useEffect(() => {
@@ -201,7 +211,6 @@ export default function Home() {
             </div>
             <h1
               className="font-display text-white font-bold text-5xl md:text-6xl lg:text-[68px] leading-[1.1] animate-fadeUp delay-100"
-              style={{ opacity: 0 }}
             >
               Building<br />
               <span className="text-[#f2854a]">the Future</span><br />
@@ -209,14 +218,12 @@ export default function Home() {
             </h1>
             <p
               className="mt-6 text-gray-300 font-body text-[16px] leading-relaxed max-w-xl animate-fadeUp delay-200"
-              style={{ opacity: 0 }}
             >
               Pushpak Associates delivers world-class external development, fabrication,
               and MEP services for Bangalore's most prestigious real estate projects.
             </p>
             <div
               className="mt-8 flex flex-wrap gap-4 animate-fadeUp delay-300"
-              style={{ opacity: 0 }}
             >
               <Link to="/projects" className="btn-orange">
                 View Our Projects
@@ -229,7 +236,7 @@ export default function Home() {
         </div>
 
         {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-500 text-[11px] font-body tracking-widest animate-fadeIn delay-600" style={{ opacity: 0 }}>
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-500 text-[11px] font-body tracking-widest animate-fadeIn delay-600">
           <span>SCROLL</span>
           <div className="w-[1px] h-10 bg-gradient-to-b from-gray-500 to-transparent" />
         </div>
@@ -283,12 +290,10 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {featuredProjects.map((p, i) => {
-              const ref = useReveal()
-              return (
+            {featuredProjects.map((p, i) => (
                 <div
                   key={p.title}
-                  ref={ref}
+                  ref={projectRefs[i]}
                   className="reveal card-hover bg-white rounded-sm overflow-hidden shadow-sm border border-gray-100"
                   style={{ transitionDelay: `${i * 120}ms` }}
                 >
@@ -302,8 +307,7 @@ export default function Home() {
                     <p className="text-[#697687] text-[16px] leading-relaxed">{p.desc}</p>
                   </div>
                 </div>
-              )
-            })}
+            ))}
           </div>
         </div>
       </section>
